@@ -1,0 +1,30 @@
+body{
+  margin:0;
+  display:flex;
+  background:#121212;
+  color:white;
+  font-family:Arial;
+}
+
+.sidebar{
+  width:220px;
+  height:100vh;
+  background:black;
+  padding:20px;
+}
+
+.main{
+  flex:1;
+  padding:30px;
+}
+
+.cards{
+  display:flex;
+  gap:20px;
+}
+
+.card{
+  background:#1e1e1e;
+  padding:30px;
+  border-radius:10px;
+}
